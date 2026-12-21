@@ -79,6 +79,6 @@ This project helped strengthen practical skills in data cleaning, data manipulat
 
 ---
 
-**Project Type:** Exploratory Data Analysis (EDA)  
-**Domain:** Food & Restaurant Industry  
-**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
+## Author
+
+Shubham Verma
